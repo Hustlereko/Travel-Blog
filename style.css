@@ -1,0 +1,94 @@
+header {
+  position: fixed;
+  top: 0;
+
+  background-color: rgba(78, 164, 135, 1);
+  height: 8rem;
+  width: 100%;
+  padding-top: 2rem;
+  padding-left: 9rem;
+
+  a {
+    color: white;
+    text-decoration: none;
+  }
+
+  img {
+    height: 4.5rem;
+    width: 4.5rem;
+  }
+
+  .content {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+}
+
+.slider-hero {
+  position: relative;
+  background-color: black;
+
+  height: 150px;
+  width: 250px;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+
+  overflow: hidden;
+}
+
+.slider-hero input {
+  z-index: 2;
+}
+
+.slider-hero-wrapper {
+  display: flex;
+  z-index: 1;
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 400%;
+  height: 100%;
+
+  transition: all 1s ease-in-out;
+}
+
+.slider-hero-element {
+  width: calc(100% / 4);
+  height: 100%;
+}
+
+.element-one {
+  background-color: aqua;
+}
+
+.element-two {
+  background-color: brown;
+}
+
+.element-three {
+  background-color: yellow;
+}
+
+.element-four {
+  background-color: rgb(8, 0, 255);
+}
+
+.slider-hero input[value="one"]:checked ~ .slider-hero-wrapper {
+  transform: translateX(0);
+}
+
+.slider-hero input[value="two"]:checked ~ .slider-hero-wrapper {
+  transform: translateX(calc(-100% / 4));
+}
+
+.slider-hero input[value="three"]:checked ~ .slider-hero-wrapper {
+  transform: translateX(calc(-200% / 4));
+}
+
+.slider-hero input[value="four"]:checked ~ .slider-hero-wrapper {
+  transform: translateX(calc(-300% / 4));
+}
