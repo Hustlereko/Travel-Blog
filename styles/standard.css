@@ -57,7 +57,12 @@ header {
       }
     }
 
-    &:active{color: rgba(241,201,83,1);}
+    &:active {
+      color: rgba(241, 201, 83, 1);
+      &::after {
+        opacity: 0;
+      }
+    }
 
     &::after {
       opacity: 0;
@@ -84,14 +89,11 @@ header {
     &:nth-child(3)::after {
       background-image: url("../assets/icons/header-contact-line-icon.png");
     }
-
-    
   }
 
   img {
-      height: 4.5rem;
-      width: 4.5rem;
-      margin-right: 6.4rem;
-    }
-
+    height: 4.5rem;
+    width: 4.5rem;
+    margin-right: 6.4rem;
+  }
 }
