@@ -1,29 +1,4 @@
-header {
-  position: fixed;
-  top: 0;
 
-  background-color: rgba(78, 164, 135, 1);
-  height: 8rem;
-  width: 100%;
-  padding-top: 2rem;
-  padding-left: 9rem;
-
-  a {
-    color: white;
-    text-decoration: none;
-  }
-
-  img {
-    height: 4.5rem;
-    width: 4.5rem;
-  }
-
-  .content {
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-  }
-}
 
 .slider-hero {
   position: relative;
