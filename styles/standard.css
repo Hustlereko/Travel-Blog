@@ -13,10 +13,11 @@
 /* 1Rem = 16px      0,5Rem = 8px*/
 
 .content {
-  display: flex;
-  align-items: center;
   max-width: 1440px;
   width: 100%;
+  height: auto;
+  padding-inline: clamp(1rem, calc(15.278dvw - 101.33px), 7.5rem);
+  margin-inline: auto;
 }
 
 header {
