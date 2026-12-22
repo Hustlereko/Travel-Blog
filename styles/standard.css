@@ -97,3 +97,56 @@ header {
     margin-right: 6.4rem;
   }
 }
+
+footer {
+  background-color: rgba(78, 164, 135, 1);
+  height: 9.5rem;
+  font-family: Palanquin;
+  font-weight: 400;
+  font-size: 18px;
+  color: white;
+
+  .content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    padding: 0 7.5rem;
+
+    .copy-right {
+      display: flex;
+      align-items: center;
+      gap: 0.5em;
+
+      img {
+        height: 1.5rem;
+        width: 1.5rem;
+      }
+    }
+  }
+
+  .footer-left {
+    display: flex;
+    align-items: center;
+    gap: 4.5rem;
+
+    nav {
+      display: flex;
+      gap: 4.5rem;
+
+      a {
+        text-decoration: none;
+        color: white;
+      }
+    }
+  }
+
+  .social-media {
+    display: flex;
+    gap: 1rem;
+    
+    img {
+      height: 2rem;
+    }
+  }
+}
