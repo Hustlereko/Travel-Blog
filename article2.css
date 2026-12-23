@@ -1,19 +1,63 @@
 main {
+    width: 100%;
     max-width: 1440px;
     height: auto;
-    /* padding-block: clamp(); */
+    margin-inline: auto;
+    padding: 0 8rem 8rem 8rem;
 
-    #tipps-and-share {
-        max-width: 1080px;
+    .content-section-one{
         width: 100%;
         height: auto;
 
+        display: flex;
+        flex-direction: column;
+        /* gap: 48px; */
+
+        > p{
+            padding-block: clamp(20px, 3.5dvw, 40px);
+
+        }
+            
+        figure{
+            padding-bottom: clamp(20px, 3.5dvw, 40px);
+        }
+
+        article {
+        
+            .article-one {
+                padding-bottom: clamp(20px, 1.94dvw, 28px);
+
+            }
+
+            .article-two {
+                padding-bottom: clamp(20px, 1.94dvw, 28px);
+            }
+
+            ul {
+                padding-left: 1.7rem;
+                padding-bottom: clamp(20px, 1.94dvw, 28px);
+            }
+
+            .article-three{
+                padding-bottom: clamp(24px, 6.77dvw, 88px);
+            }
+        }
+    }
+
+    #tipps {
+        max-width: 960px;
+        width: 100%;
+        height: auto;
+        margin-top: 45px;
+
         .protipp-container {
             position: relative;
+            width: 85%;
+            margin-inline: auto;
 
             .protipp-icon {
                 position: absolute;
-                top: -55px;
+                top: -40px;
                 left: -40px;
                 transform: rotate(-15deg);
 
@@ -23,16 +67,16 @@ main {
                 border-radius: 10px;
                 background-color: rgba(78, 164, 135, 1);
 
-                width: 12.25rem;
-                height: 4.25rem;
+                width: 12.52rem;
+                height: 3.6rem;
 
                 gap: 10px;
                 border-radius: 10px;
                 background-color: rgba(78, 164, 135, 1);
 
                 > img {
-                    width: 3.125rem;
-                    height: 3.125rem;
+                    width: 2.5rem;
+                    height: 2.5rem;
 
                     transform: rotate(15deg);
                     top: 0.5rem;
@@ -53,17 +97,25 @@ main {
         }
 
         article {
+            width: 100%;
+            height: auto;
+
             border-radius: 1.875rem;
             background-color: rgba(78, 164, 135, 0.2);
 
-            padding-left: 2.5rem;
+            padding-left: clamp(16px, 3dvw, 40px);
+            padding-right: clamp(16px, 1.8dvw, 24px);
             padding-block: 1.3rem;
+
+            p{
+                line-height: 1.5;
+                margin-block: 1rem;
+            }
 
             > ol {
                 display: flex;
                 flex-direction: column;
-                align-items: end;
-
+                
                 li {
                     font-family: "Palanquin";
                     font-size: 1rem;
@@ -73,14 +125,20 @@ main {
             }
         }
     }
-    .share-section {
-        position: static;
-        height: 154px;
+
+    #share {
+        position: relative;
+        height: auto;
         width: 493px;
+        margin-inline: auto;
+        
+
         display: flex;
         align-items: center;
         flex-direction: column;
         gap: 48px;
+
+        padding-top: 80px;
 
         img {
             position: absolute;

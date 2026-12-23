@@ -21,9 +21,6 @@
 }
 
 header {
-  position: fixed;
-  top: 0;
-
   font-family: "Arima";
   font-weight: 700;
 
@@ -31,7 +28,7 @@ header {
   height: 8rem;
   width: 100%;
   padding-top: 2rem;
-  padding-left: 9rem;
+  /* padding: 0 8rem 0 8rem; */
 
   .content {
     height: 4.5rem;
