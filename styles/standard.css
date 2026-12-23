@@ -20,6 +20,17 @@
   margin-inline: auto;
 }
 
+body{
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+
+}
+
+main{
+  flex: 1;
+}
+
 header {
   font-family: "Arima";
   font-weight: 700;
