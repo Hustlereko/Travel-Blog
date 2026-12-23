@@ -101,3 +101,51 @@
 .slider-hero input[value="four"]:checked ~ .slider-hero-wrapper {
   transform: translateX(calc(-300% / 4));
 } */
+
+#faq {
+  flex-direction: column;
+
+  .content {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  h2 {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    img {
+      width: 36px;
+    }
+  }
+  .collapsible {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+
+    details {
+      width: 1200px;
+      border: 15px #f1c953 solid;
+      border-radius: 12px;
+
+      summary {
+        font-size: 24px;
+        font-family: "Palanquin";
+        font-style: normal;
+        font-weight: 700;
+        color: #54370d;
+        background-color: #f1c953;
+        cursor: pointer;
+      }
+
+      p {
+        font-family: "Palanquin";
+        font-style: normal;
+        font-weight: 500;
+        font-size: 16px;
+        color: #54370d;
+        padding: 4px 10px;
+      }
+    }
+  }
+}
