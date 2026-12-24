@@ -4,41 +4,95 @@ main {
     height: auto;
     margin-inline: auto;
 
-    .content-section-one{
+    .content-section-one {
         width: 100%;
         height: auto;
 
         display: flex;
         flex-direction: column;
-        /* gap: 48px; */
 
-        > p{
-            padding-block: clamp(20px, 3.5dvw, 40px);
+        > p {
+            font-family: "Palanquin";
+            font-size: clamp(1rem, 1.5dvw, 1.5rem);
+            font-style: normal;
+            font-weight: 400;
 
+            color: rgba(61, 61, 61, 1);
+
+            padding-top: clamp(1.25rem, 3.5dvw, 2.5rem);
         }
-            
-        figure{
-            padding-bottom: clamp(20px, 3.5dvw, 40px);
+
+        figure {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+
+            video {
+                width: 100%;
+                max-width: clamp(21.5625rem, 62.5dvw, 58.1875rem);
+                height: auto;
+                border-radius: 2.5rem;
+            }
+
+            padding-block: clamp(1.25rem, 5.5dvw, 5rem);
         }
 
         article {
-        
             .article-one {
-                padding-bottom: clamp(20px, 1.94dvw, 28px);
+                font-family: "Palanquin";
+                font-size: clamp(1rem, 1.5dvw, 1.5rem);
+                font-style: normal;
+                font-weight: 400;
 
+                color: rgba(61, 61, 61, 1);
+
+                padding-bottom: clamp(1.25rem, 1.94dvw, 1.75rem);
             }
 
             .article-two {
-                padding-bottom: clamp(20px, 1.94dvw, 28px);
+                font-family: "Palanquin";
+                font-size: clamp(1rem, 1.5dvw, 1.5rem);
+                font-style: normal;
+                font-weight: 400;
+
+                color: rgba(61, 61, 61, 1);
+
+                padding-bottom: clamp(1.25rem, 1.94dvw, 1.75rem);
             }
 
             ul {
-                padding-left: 1.7rem;
-                padding-bottom: clamp(20px, 1.94dvw, 28px);
+                padding-left: 2rem;
+                padding-bottom: clamp(1.25rem, 1.94dvw, 1.75rem);
+
+                li{
+                    font-family: "Palanquin";
+                    font-size: clamp(1rem, 1.5dvw, 1.5rem);
+                    font-style: normal;
+                    font-weight: 400;
+
+                    color: rgba(61, 61, 61, 1);
+
+                    &::marker{
+                        font-size: 0.625rem;
+                    }
+
+                    strong{
+                        font-family: inherit;
+                        font-size: inherit;
+                        font-weight: 700;
+                    }
+                }
             }
 
-            .article-three{
-                padding-bottom: clamp(24px, 6.77dvw, 88px);
+            .article-three {
+                font-family: "Palanquin";
+                font-size: clamp(1rem, 1.5dvw, 1.5rem);
+                font-style: normal;
+                font-weight: 400;
+
+                color: rgba(61, 61, 61, 1);
+
+                padding-bottom: clamp(1.5rem, 6.77dvw, 5.5rem);
             }
         }
     }
@@ -46,7 +100,7 @@ main {
     #tipps {
         width: 100%;
         height: auto;
-        margin-top: 45px;
+        margin-top: 2.8125rem;
 
         .protipp-container {
             position: relative;
@@ -55,21 +109,21 @@ main {
 
             .protipp-icon {
                 position: absolute;
-                top: -40px;
-                left: -40px;
+                top: -3rem;
+                left: -2.5rem;
                 transform: rotate(-15deg);
 
                 display: flex;
                 justify-content: center;
 
-                border-radius: 10px;
+                border-radius: 0.625rem;
                 background-color: rgba(78, 164, 135, 1);
 
                 width: 12.52rem;
                 height: 3.6rem;
 
-                gap: 10px;
-                border-radius: 10px;
+                gap: 0.625rem;
+                border-radius: 0.625rem;
                 background-color: rgba(78, 164, 135, 1);
 
                 > img {
@@ -101,11 +155,11 @@ main {
             border-radius: 1.875rem;
             background-color: rgba(78, 164, 135, 0.2);
 
-            padding-left: clamp(16px, 3dvw, 40px);
-            padding-right: clamp(16px, 1.8dvw, 24px);
+            padding-left: clamp(1rem, 3dvw, 2.5rem);
+            padding-right: clamp(1rem, 1.8dvw, 1.5rem);
             padding-block: 1.3rem;
 
-            p{
+            p {
                 line-height: 1.5;
                 margin-block: 1rem;
             }
@@ -113,12 +167,14 @@ main {
             > ol {
                 display: flex;
                 flex-direction: column;
-                
+
                 li {
                     font-family: "Palanquin";
-                    font-size: 1.1rem;
+                    font-size: clamp(1rem, 1.5dvw, 1.5rem);
                     font-style: normal;
                     font-weight: 400;
+
+                    color: rgba(61, 61, 61, 1);
                 }
             }
         }
@@ -129,7 +185,6 @@ main {
         height: auto;
         width: 30.8125rem;
         margin-inline: auto;
-        
 
         display: flex;
         align-items: center;
@@ -137,11 +192,10 @@ main {
         gap: 3rem;
 
         padding-block: 5rem;
-        
 
         img {
             position: absolute;
-            
+
             left: 1.25rem;
             bottom: 5rem;
         }
