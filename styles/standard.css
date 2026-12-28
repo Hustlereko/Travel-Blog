@@ -116,7 +116,7 @@ footer {
     justify-content: space-between;
     align-items: center;
     height: 100%;
-    padding: 0 7.5rem;
+    padding-inline:  clamp(1.5rem, 8.33dvw, 7.5rem);
 
     .copy-right {
       display: flex;

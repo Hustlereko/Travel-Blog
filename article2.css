@@ -103,7 +103,7 @@ main {
             line-height: 1.2;
 
             &:first-of-type {
-                font-weight: 700;
+                font-weight: 400;
                 font-family: "Arima";
                 font-size: 1.25rem;
             }
@@ -125,7 +125,7 @@ main {
 
         p {
             font-family: "Palanquin";
-            font-size: clamp(1rem, 1.5dvw, 1.5rem);
+            font-size: clamp(1.2rem, 1.9dvw, 1.5rem);
             font-style: normal;
             font-weight: 400;
 
@@ -150,7 +150,7 @@ main {
         article {
             .article-one {
                 font-family: "Palanquin";
-                font-size: clamp(1rem, 1.5dvw, 1.5rem);
+                font-size: clamp(1rem, 1.9dvw, 1.5rem);
                 font-style: normal;
                 font-weight: 400;
 
@@ -161,7 +161,7 @@ main {
 
             .article-two {
                 font-family: "Palanquin";
-                font-size: clamp(1rem, 1.5dvw, 1.5rem);
+                font-size: clamp(1rem, 1.9dvw, 1.5rem);
                 font-style: normal;
                 font-weight: 400;
 
@@ -176,7 +176,7 @@ main {
 
                 li {
                     font-family: "Palanquin";
-                    font-size: clamp(1rem, 1.5dvw, 1.5rem);
+                    font-size: clamp(1rem, 1.9dvw, 1.5rem);
                     font-style: normal;
                     font-weight: 400;
 
@@ -196,7 +196,7 @@ main {
 
             .article-three {
                 font-family: "Palanquin";
-                font-size: clamp(1rem, 1.5dvw, 1.5rem);
+                font-size: clamp(1rem, 1.9dvw, 1.5rem);
                 font-style: normal;
                 font-weight: 400;
 
@@ -281,7 +281,7 @@ main {
 
                 li {
                     font-family: "Palanquin";
-                    font-size: clamp(1rem, 1.5dvw, 1.5rem);
+                    font-size: clamp(1rem, 1.9dvw, 1.5rem);
                     font-style: normal;
                     font-weight: 400;
 
@@ -315,7 +315,7 @@ main {
         p {
             text-align: center;
             font-family: "Arima";
-            font-size: 1.5rem;
+            font-size: clamp(1.25rem, 1.9dvw, 1.5rem);
         }
 
         a {
@@ -338,6 +338,46 @@ main {
                 position: static;
                 height: 1.5rem;
                 width: 1.625rem;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 53.125rem) {
+    /* 850px */
+
+    header{
+
+        nav{
+            display: none;
+        }
+    }
+
+    .hero {
+        .content {
+            flex-direction: column;
+        }
+
+        aside {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+    }
+
+    footer {
+        .content{
+            align-items: end;
+        }
+        
+        .footer-left {
+            flex-direction: column-reverse;
+            gap: 0;
+
+            nav {
+                flex-direction: column;
+                gap: 0;
+
             }
         }
     }
